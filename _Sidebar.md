@@ -10,9 +10,9 @@ What does this look like?
     <li>
     <details>
     <summary>[[Second Page]]</summary>
-
-    [[Another Page]]
-
+    <ul>
+      <li>[[Another Page]]</li>
+    </ul>
     </details>
     </li>
   </ul>
