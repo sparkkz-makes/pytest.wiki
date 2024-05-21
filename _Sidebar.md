@@ -4,8 +4,11 @@ What does this look like?
 
 ## Page links
 
-[[Home]]
+<details>
+<summary>[[Home]]</summary>
 
 [[Second Page]]
 
 [[Another Page]]
+
+</details?
