@@ -7,8 +7,11 @@ What does this look like?
 <details>
 <summary>[[Home]]</summary>
 
-[[Second Page]]
+<details>
+<summary>[[Second Page]]</summary>
 
 [[Another Page]]
+
+</details>
 
 </details?
